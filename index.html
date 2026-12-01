@@ -8,12 +8,12 @@
 <meta property="og:image" content="https://stautoankauf.de/assets/abholung-1400.webp">
 <meta property="og:locale" content="de_DE">
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Verkaufe dein Auto mit Motorschaden oder Unfallschaden an ST Automobile: Ankauf in ganz Bayern und Baden-Württemberg, kostenlose Abholung, Geld sofort – bar oder per Überweisung.">
+<meta name="description" content="Verkaufe dein Auto mit Motorschaden oder Unfallschaden an ST Automobile: Unfallwagen mit Gutachten 100 € über Restwert, Ankauf in ganz Bayern und Baden-Württemberg, kostenlose Abholung, Geld sofort.">
 <meta name="theme-color" content="#111012">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/archivo-se-Medium.woff" as="font" type="font/woff" crossorigin>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"AutomotiveBusiness","name":"ST Automobile","legalName":"Stöckl und Straßer Räumungsservice GbR","url":"https://stautoankauf.de","description":"Ankauf von Autos mit Motorschaden, Unfallschaden, ohne TÜV oder nicht fahrbereit. Kostenlose Abholung in ganz Bayern und Baden-Württemberg.","telephone":"+49 151 29629104","email":"stauto.ankauf@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Angerweg 1","postalCode":"86672","addressLocality":"Thierhaupten","addressCountry":"DE"},"areaServed":[{"@type":"State","name":"Bayern"},{"@type":"State","name":"Baden-Württemberg"}]}
+{"@context":"https://schema.org","@type":"AutomotiveBusiness","name":"ST Automobile","legalName":"Stöckl und Straßer Räumungsservice GbR","url":"https://stautoankauf.de","description":"Ankauf von Autos mit Motorschaden, Unfallschaden, Getriebeschaden oder nicht fahrbereit. Kostenlose Abholung in ganz Bayern und Baden-Württemberg.","telephone":"+49 151 29629104","email":"stauto.ankauf@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Angerweg 1","postalCode":"86672","addressLocality":"Thierhaupten","addressCountry":"DE"},"areaServed":[{"@type":"State","name":"Bayern"},{"@type":"State","name":"Baden-Württemberg"}]}
 </script>
 <style>
 /* Layout: nur die Kopfleiste schwarz (Logo + WhatsApp), alles darunter auf Weiß mit feinen Linien; Formular als Herzstück; mobil feste Aktionsleiste unten. Festes Markenbild, daher kein Dark-Mode-Wechsel. */
@@ -80,6 +80,11 @@ h1,h2,h3,legend{font-family:var(--display);text-wrap:balance;margin:0}
 .facts svg{width:20px;height:20px;flex:none;color:var(--red);margin-top:2px}
 .hero-photo{margin:0;position:relative;border-radius:18px;overflow:hidden}
 .hero-photo img{width:100%;height:auto;aspect-ratio:2576/1450;object-fit:cover}
+.promo{display:flex;gap:14px;align-items:center;margin-top:24px;padding:14px 16px;border-radius:14px;background:var(--white);border:1.5px solid var(--red);text-decoration:none;color:var(--text);box-shadow:0 14px 30px -22px rgba(215,20,26,.6)}
+.promo .promo-badge{flex:none;display:grid;place-items:center;min-width:76px;height:56px;padding:0 10px;border-radius:10px;background:var(--red);color:var(--white);font:700 22px/1 var(--display);letter-spacing:-.01em}
+.promo b{display:block;font:600 16px/1.3 var(--display)}
+.promo .promo-sub{display:block;color:var(--muted);font-size:14px;line-height:1.45;margin-top:2px}
+.promo:hover{background:#fff8f8}
 .hero-photo figcaption{position:absolute;left:12px;bottom:12px;background:rgba(255,255,255,.92);backdrop-filter:blur(6px);color:var(--text);font-size:13px;font-weight:600;padding:7px 12px;border-radius:999px}
 
 /* PLZ-Check */
@@ -100,12 +105,35 @@ section{padding-block:72px;border-top:1px solid var(--line)}
 .sec-head h2{font-weight:500;font-size:clamp(24px,3.3vw,33px);line-height:1.18;letter-spacing:-.015em;margin-top:12px}
 .sec-head p{color:var(--muted);margin:12px 0 0;font-size:17px}
 
-.kinds{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.kinds{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
 .kind{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:20px 18px}
 .kind b{display:block;font:600 17px/1.3 var(--display);margin-bottom:6px}
 .kind span{color:var(--muted);font-size:14px;line-height:1.5;display:block}
 .kind.main{border:1.5px solid var(--red)}
 .kind.main b{color:var(--red)}
+
+/* Restwert-Angebot */
+.rw{background:var(--ink);color:var(--white);border-top:0}
+.rw .eyebrow{color:#ff6b70}
+.rw .sec-head p{color:#c9c6cd}
+.rw-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.rw-calc{background:#1d1c20;border:1px solid #2e2d33;border-radius:18px;padding:24px}
+.rw-row{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid #2e2d33;font-size:16px}
+.rw-row:last-of-type{border-bottom:0}
+.rw-row b{font:600 18px/1.3 var(--display);white-space:nowrap}
+.rw-row.plus b{color:#5fd48a}
+.rw-row.sum{border-top:2px solid var(--red);border-bottom:0;margin-top:6px;padding-top:16px}
+.rw-row.sum b{font-size:24px}
+.rw-calc small{display:block;color:#9b97a0;font-size:13px;margin-top:10px}
+.rw-steps{list-style:none;margin:0;padding:0}
+.rw-steps li{padding:14px 0 14px 34px;border-top:1px solid #2e2d33;position:relative;color:#dcd9df}
+.rw-steps li:first-child{border-top:0;padding-top:0}
+.rw-steps li::before{content:"";position:absolute;left:4px;top:21px;width:14px;height:8px;border-left:2.5px solid #ff6b70;border-bottom:2.5px solid #ff6b70;transform:rotate(-45deg)}
+.rw-steps li:first-child::before{top:7px}
+.rw-steps b{color:var(--white)}
+.rw .btn{margin-top:22px}
+.rw-cond{margin:22px 0 0;font-size:13px;line-height:1.55;color:#9b97a0}
+@media (max-width:900px){.rw-grid{grid-template-columns:1fr;gap:28px}}
 
 /* Ablauf */
 .steps{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
@@ -253,13 +281,17 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
       <div>
         <p class="eyebrow">Autoankauf in Bayern &amp; Baden-Württemberg</p>
         <h1>Verkaufe deinen <em>Motorschaden</em> oder <em>Unfallschaden</em>.</h1>
-        <p class="hero-lead">Wir kaufen dein Auto in jedem Zustand, auch ohne TÜV und nicht fahrbereit. Wir holen es kostenlos mit dem Anhänger ab und du bekommst dein Geld sofort.</p>
+        <p class="hero-lead">Wir kaufen dein Auto mit Motorschaden, Unfallschaden oder Getriebeschaden, auch wenn es nicht mehr fährt. Wir holen es kostenlos mit dem Anhänger ab und du bekommst dein Geld sofort.</p>
         <ul class="facts">
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Kostenlose Abholung</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Geld sofort: bar oder Überweisung</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Auch ohne TÜV</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Auch mit Getriebeschaden</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Auch nicht fahrbereit</li>
         </ul>
+        <a class="promo" href="#restwert">
+          <span class="promo-badge">+100 €</span>
+          <span><b>Unfallschaden mit Gutachten?</b><span class="promo-sub">Wir zahlen 100 € mehr als das höchste Restwertangebot aus deinem Gutachten bzw. der Restwertbörse.</span></span>
+        </a>
         <div class="hero-cta">
           <a class="btn btn-red" href="#anfrage">Kostenloses Angebot anfordern</a>
           <a class="btn btn-wa wa-link" href="https://wa.me/4915129629104" target="_blank" rel="noopener">Per WhatsApp schreiben</a>
@@ -285,10 +317,38 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
       <div class="kinds">
         <div class="kind main"><b>Motorschaden</b><span>Motor defekt, springt nicht an, Kolbenfresser, Zahnriemen</span></div>
         <div class="kind main"><b>Unfallschaden</b><span>Unfallwagen mit Blechschaden oder schwerem Unfallschaden</span></div>
-        <div class="kind"><b>Getriebeschaden</b><span>Getriebe oder Kupplung kaputt</span></div>
-        <div class="kind"><b>Ohne TÜV</b><span>TÜV abgelaufen oder Reparatur zu teuer</span></div>
-        <div class="kind"><b>Nicht fahrbereit</b><span>Wir laden mit der Seilwinde auf</span></div>
+        <div class="kind main"><b>Getriebeschaden</b><span>Getriebe oder Kupplung kaputt</span></div>
+        <div class="kind main"><b>Nicht fahrbereit</b><span>Wir laden mit der Seilwinde auf</span></div>
       </div>
+    </div>
+  </section>
+
+  <section class="rw" id="restwert">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Restwert-Garantie</p>
+        <h2>Unfallwagen mit Gutachten? Wir zahlen 100 € mehr als dein Restwertangebot.</h2>
+        <p>Nach einem Unfall ermittelt der Gutachter den Restwert deines Autos, meist über eine Restwertbörse. Schick uns das höchste Angebot aus deinem Gutachten und wir legen 100 € obendrauf. Ohne Verhandeln, mit kostenloser Abholung.</p>
+      </div>
+      <div class="rw-grid">
+        <div class="rw-calc" aria-label="Rechenbeispiel">
+          <div class="rw-row"><span>Höchstes Restwertangebot laut Gutachten</span><b>2.400 €</b></div>
+          <div class="rw-row plus"><span>Unser Aufschlag</span><b>+ 100 €</b></div>
+          <div class="rw-row"><span>Abholung mit Anhänger</span><b>0 €</b></div>
+          <div class="rw-row sum"><span>Du bekommst von uns</span><b>2.500 €</b></div>
+          <small>Rechenbeispiel. Ausgezahlt wird sofort bei Abholung, bar oder per Überweisung.</small>
+        </div>
+        <div>
+          <ul class="rw-steps">
+            <li><b>Gutachten zur Hand nehmen:</b> Dort stehen der Restwert und das höchste Angebot aus der Restwertbörse.</li>
+            <li><b>Per WhatsApp schicken:</b> Foto der Restwert-Seite bzw. das Angebot und ein paar Bilder vom Auto.</li>
+            <li><b>Zusage bekommen:</b> Wir bestätigen dir den Preis von Restwert + 100 €, meist noch am selben Tag.</li>
+            <li><b>Abholung &amp; Geld:</b> Wir holen das Auto kostenlos ab, du bekommst dein Geld sofort.</li>
+          </ul>
+          <a class="btn btn-wa wa-link" data-wa="Hallo, ich habe ein Gutachten mit Restwertangebot für meinen Unfallwagen und möchte euer Angebot (Restwert + 100 €) nutzen." href="https://wa.me/4915129629104" target="_blank" rel="noopener">Restwertangebot per WhatsApp schicken</a>
+        </div>
+      </div>
+      <p class="rw-cond">Bedingungen: Gilt für Fahrzeuge mit Unfallschaden, für die ein Gutachten mit schriftlichem Restwertangebot (z. B. aus einer Restwertbörse) vorliegt. Das Angebot muss zum Zeitpunkt der Anfrage noch gültig sein. Maßgeblich ist das höchste Angebot im Gutachten. Das Fahrzeug muss dem im Gutachten beschriebenen Zustand entsprechen und mit Fahrzeugbrief und Schlüssel in Bayern oder Baden-Württemberg übergeben werden.</p>
     </div>
   </section>
 
@@ -433,6 +493,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
                       <select id="unfallstelle" name="unfallstelle"><option value="">Bitte wählen</option><option>Vorne</option><option>Hinten</option><option>Seite links</option><option>Seite rechts</option><option>Mehrere Stellen</option></select></div>
                     <div class="field"><label for="airbags">Airbags ausgelöst?</label>
                       <select id="airbags" name="airbags"><option value="">Bitte wählen</option><option>Nein</option><option>Ja</option><option>Weiß nicht</option></select></div>
+                    <div class="field full"><label for="restwert">Restwertangebot aus dem Gutachten <span class="opt">(falls vorhanden)</span></label><input id="restwert" name="restwertangebot" inputmode="numeric" placeholder="z. B. 2400 €"><span class="hint">Wir zahlen 100 € mehr als das höchste Restwertangebot aus deinem Gutachten.</span></div>
                   </div>
                 </div>
                 <div class="field" data-req data-group="anspringen">
@@ -510,7 +571,8 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
         <details><summary>Was kostet die Abholung?</summary><p>Nichts. Die Abholung mit unserem Anhänger ist in ganz Bayern und Baden-Württemberg kostenlos.</p></details>
         <details><summary>Wie bekomme ich mein Geld?</summary><p>Sofort bei der Abholung, wahlweise bar oder per Überweisung.</p></details>
         <details><summary>Kauft ihr auch Unfallwagen?</summary><p>Ja. Wir kaufen Autos mit Unfallschaden genauso wie Autos mit Motorschaden oder Getriebeschaden.</p></details>
-        <details><summary>Kauft ihr auch Autos ohne TÜV oder nicht fahrbereit?</summary><p>Ja. Nicht fahrbereite Autos ziehen wir mit der Seilwinde auf den Anhänger.</p></details>
+        <details><summary>Ich habe ein Gutachten mit Restwertangebot. Was zahlt ihr?</summary><p>100 € mehr als das höchste Restwertangebot aus deinem Gutachten bzw. der Restwertbörse, solange das Angebot noch gültig ist und das Auto dem Zustand im Gutachten entspricht. Schick uns einfach ein Foto der Restwert-Seite per WhatsApp.</p></details>
+        <details><summary>Kauft ihr auch Autos, die nicht fahrbereit sind?</summary><p>Ja. Nicht fahrbereite Autos ziehen wir mit der Seilwinde auf den Anhänger.</p></details>
                 <details><summary>Wie erreiche ich euch?</summary><p>Am schnellsten per WhatsApp unter 0151 29629104 oder über das Formular auf dieser Seite.</p></details>
         <details><summary>Wo kauft ihr an?</summary><p>In ganz Bayern und Baden-Württemberg, zum Beispiel in München, Nürnberg, Augsburg, Regensburg, Stuttgart, Mannheim, Karlsruhe, Freiburg und Ulm, und in allen Orten dazwischen.</p></details>
       </div>
@@ -544,7 +606,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
   function lookup(p){ return /^\d{5}$/.test(p) ? (p in table ? table[p] : -1) : null; }
 
   function waHref(text){ return "https://wa.me/" + WA + "?text=" + encodeURIComponent(text); }
-  document.querySelectorAll(".wa-link").forEach(function(a){ a.href = waHref("Hallo, ich möchte mein Auto verkaufen."); });
+  document.querySelectorAll(".wa-link").forEach(function(a){ a.href = waHref(a.getAttribute("data-wa") || "Hallo, ich möchte mein Auto verkaufen."); });
 
   var form = document.getElementById("f"), step = 1;
   var steps = form.querySelectorAll("fieldset[data-step]");
@@ -611,6 +673,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
       "",
       "SCHADEN & ZUSTAND",
       "Schaden: " + form.schaden.value + (unfall ? " (Stelle: " + (val("unfallstelle") || "-") + ", Airbags: " + (val("airbags") || "-") + ")" : ""),
+      unfall ? "Restwertangebot Gutachten: " + (val("restwert") ? val("restwert") + "  -> unser Angebot +100 €" : "-") : "",
       "Springt an: " + form.anspringen.value + " | Fahrbereit: " + form.fahrbereit.value,
       "TÜV: " + (val("tuev") || "-") + " | " + val("angemeldet"),
       "Brief: " + val("brief") + " | Schlüssel: " + val("schluessel"),
