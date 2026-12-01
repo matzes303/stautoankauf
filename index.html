@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/archivo-se-Medium.woff" as="font" type="font/woff" crossorigin>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"AutomotiveBusiness","name":"ST Automobile","legalName":"Stöckl und Straßer Räumungsservice GbR","url":"https://stautoankauf.de","description":"Ankauf von Autos mit Motorschaden, Unfallschaden, ohne TÜV oder nicht fahrbereit. Kostenlose Abholung in ganz Bayern und Baden-Württemberg.","telephone":"+49 151 29629104","email":"stauto.ankauf@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Angerweg 1","postalCode":"86672","addressLocality":"Thierhaupten","addressCountry":"DE"},"areaServed":[{"@type":"State","name":"Bayern"},{"@type":"State","name":"Baden-Württemberg"}]}
+{"@context":"https://schema.org","@type":"AutomotiveBusiness","name":"ST Automobile","legalName":"Stöckl und Straßer Räumungsservice GbR","url":"https://stautoankauf.de","description":"Ankauf von Autos mit Motorschaden, Unfallschaden, Getriebeschaden oder nicht fahrbereit. Kostenlose Abholung in ganz Bayern und Baden-Württemberg.","telephone":"+49 151 29629104","email":"stauto.ankauf@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Angerweg 1","postalCode":"86672","addressLocality":"Thierhaupten","addressCountry":"DE"},"areaServed":[{"@type":"State","name":"Bayern"},{"@type":"State","name":"Baden-Württemberg"}]}
 </script>
 <style>
 /* Layout: nur die Kopfleiste schwarz (Logo + WhatsApp), alles darunter auf Weiß mit feinen Linien; Formular als Herzstück; mobil feste Aktionsleiste unten. Festes Markenbild, daher kein Dark-Mode-Wechsel. */
@@ -105,7 +105,7 @@ section{padding-block:72px;border-top:1px solid var(--line)}
 .sec-head h2{font-weight:500;font-size:clamp(24px,3.3vw,33px);line-height:1.18;letter-spacing:-.015em;margin-top:12px}
 .sec-head p{color:var(--muted);margin:12px 0 0;font-size:17px}
 
-.kinds{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.kinds{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
 .kind{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:20px 18px}
 .kind b{display:block;font:600 17px/1.3 var(--display);margin-bottom:6px}
 .kind span{color:var(--muted);font-size:14px;line-height:1.5;display:block}
@@ -281,11 +281,11 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
       <div>
         <p class="eyebrow">Autoankauf in Bayern &amp; Baden-Württemberg</p>
         <h1>Verkaufe deinen <em>Motorschaden</em> oder <em>Unfallschaden</em>.</h1>
-        <p class="hero-lead">Wir kaufen dein Auto in jedem Zustand, auch ohne TÜV und nicht fahrbereit. Wir holen es kostenlos mit dem Anhänger ab und du bekommst dein Geld sofort.</p>
+        <p class="hero-lead">Wir kaufen dein Auto mit Motorschaden, Unfallschaden oder Getriebeschaden, auch wenn es nicht mehr fährt. Wir holen es kostenlos mit dem Anhänger ab und du bekommst dein Geld sofort.</p>
         <ul class="facts">
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Kostenlose Abholung</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Geld sofort: bar oder Überweisung</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Auch ohne TÜV</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Auch mit Getriebeschaden</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Auch nicht fahrbereit</li>
         </ul>
         <a class="promo" href="#restwert">
@@ -317,9 +317,8 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
       <div class="kinds">
         <div class="kind main"><b>Motorschaden</b><span>Motor defekt, springt nicht an, Kolbenfresser, Zahnriemen</span></div>
         <div class="kind main"><b>Unfallschaden</b><span>Unfallwagen mit Blechschaden oder schwerem Unfallschaden</span></div>
-        <div class="kind"><b>Getriebeschaden</b><span>Getriebe oder Kupplung kaputt</span></div>
-        <div class="kind"><b>Ohne TÜV</b><span>TÜV abgelaufen oder Reparatur zu teuer</span></div>
-        <div class="kind"><b>Nicht fahrbereit</b><span>Wir laden mit der Seilwinde auf</span></div>
+        <div class="kind main"><b>Getriebeschaden</b><span>Getriebe oder Kupplung kaputt</span></div>
+        <div class="kind main"><b>Nicht fahrbereit</b><span>Wir laden mit der Seilwinde auf</span></div>
       </div>
     </div>
   </section>
@@ -573,7 +572,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
         <details><summary>Wie bekomme ich mein Geld?</summary><p>Sofort bei der Abholung, wahlweise bar oder per Überweisung.</p></details>
         <details><summary>Kauft ihr auch Unfallwagen?</summary><p>Ja. Wir kaufen Autos mit Unfallschaden genauso wie Autos mit Motorschaden oder Getriebeschaden.</p></details>
         <details><summary>Ich habe ein Gutachten mit Restwertangebot. Was zahlt ihr?</summary><p>100 € mehr als das höchste Restwertangebot aus deinem Gutachten bzw. der Restwertbörse, solange das Angebot noch gültig ist und das Auto dem Zustand im Gutachten entspricht. Schick uns einfach ein Foto der Restwert-Seite per WhatsApp.</p></details>
-        <details><summary>Kauft ihr auch Autos ohne TÜV oder nicht fahrbereit?</summary><p>Ja. Nicht fahrbereite Autos ziehen wir mit der Seilwinde auf den Anhänger.</p></details>
+        <details><summary>Kauft ihr auch Autos, die nicht fahrbereit sind?</summary><p>Ja. Nicht fahrbereite Autos ziehen wir mit der Seilwinde auf den Anhänger.</p></details>
                 <details><summary>Wie erreiche ich euch?</summary><p>Am schnellsten per WhatsApp unter 0151 29629104 oder über das Formular auf dieser Seite.</p></details>
         <details><summary>Wo kauft ihr an?</summary><p>In ganz Bayern und Baden-Württemberg, zum Beispiel in München, Nürnberg, Augsburg, Regensburg, Stuttgart, Mannheim, Karlsruhe, Freiburg und Ulm, und in allen Orten dazwischen.</p></details>
       </div>
