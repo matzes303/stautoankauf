@@ -81,9 +81,9 @@ h1,h2,h3,legend{font-family:var(--display);text-wrap:balance;margin:0}
 .hero-photo{margin:0;position:relative;border-radius:18px;overflow:hidden}
 .hero-photo img{width:100%;height:auto;aspect-ratio:2576/1450;object-fit:cover}
 .promo{display:flex;gap:14px;align-items:center;margin-top:24px;padding:14px 16px;border-radius:14px;background:var(--white);border:1.5px solid var(--red);text-decoration:none;color:var(--text);box-shadow:0 14px 30px -22px rgba(215,20,26,.6)}
-.promo-badge{flex:none;display:grid;place-items:center;min-width:76px;height:56px;padding:0 10px;border-radius:10px;background:var(--red);color:var(--white);font:700 22px/1 var(--display);letter-spacing:-.01em}
+.promo .promo-badge{flex:none;display:grid;place-items:center;min-width:76px;height:56px;padding:0 10px;border-radius:10px;background:var(--red);color:var(--white);font:700 22px/1 var(--display);letter-spacing:-.01em}
 .promo b{display:block;font:600 16px/1.3 var(--display)}
-.promo span{display:block;color:var(--muted);font-size:14px;line-height:1.45;margin-top:2px}
+.promo .promo-sub{display:block;color:var(--muted);font-size:14px;line-height:1.45;margin-top:2px}
 .promo:hover{background:#fff8f8}
 .hero-photo figcaption{position:absolute;left:12px;bottom:12px;background:rgba(255,255,255,.92);backdrop-filter:blur(6px);color:var(--text);font-size:13px;font-weight:600;padding:7px 12px;border-radius:999px}
 
@@ -290,7 +290,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
         </ul>
         <a class="promo" href="#restwert">
           <span class="promo-badge">+100 €</span>
-          <span><b>Unfallschaden mit Gutachten?</b><span>Wir zahlen 100 € mehr als das höchste Restwertangebot aus deinem Gutachten bzw. der Restwertbörse.</span></span>
+          <span><b>Unfallschaden mit Gutachten?</b><span class="promo-sub">Wir zahlen 100 € mehr als das höchste Restwertangebot aus deinem Gutachten bzw. der Restwertbörse.</span></span>
         </a>
         <div class="hero-cta">
           <a class="btn btn-red" href="#anfrage">Kostenloses Angebot anfordern</a>
