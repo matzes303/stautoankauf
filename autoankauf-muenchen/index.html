@@ -14,7 +14,7 @@
 <link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96.png"><link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png">
 <link rel="preload" href="/assets/fonts/archivo-se-Medium.woff" as="font" type="font/woff" crossorigin>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"AutomotiveBusiness","name":"ST Automobile","legalName":"Stöckl und Straßer Räumungsservice GbR","url":"https://stautoankauf.de","description":"Ankauf von Autos mit Motorschaden, Unfallschaden, Getriebeschaden oder nicht fahrbereit. Kostenlose Abholung in ganz Bayern und Baden-Württemberg.","telephone":"+49 151 29629104","email":"stauto.ankauf@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Angerweg 1","postalCode":"86672","addressLocality":"Thierhaupten","addressCountry":"DE"},"areaServed":[{"@type":"State","name":"Bayern"},{"@type":"State","name":"Baden-Württemberg"}]}
+{"@context":"https://schema.org","@type":"AutomotiveBusiness","name":"ST Automobile","legalName":"Stöckl und Straßer Räumungsservice GbR","url":"https://stautoankauf.de","description":"Ankauf von Autos mit Motorschaden, Unfallschaden, Getriebeschaden oder nicht fahrbereit. Kostenlose Abholung in ganz Bayern und Baden-Württemberg.","telephone":"+49 151 29629104","email":"stauto.ankauf@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Angerweg 1","postalCode":"86672","addressLocality":"Thierhaupten","addressCountry":"DE"},"areaServed":[{"@type":"City","name":"München"},{"@type":"State","name":"Bayern"},{"@type":"State","name":"Baden-Württemberg"}]}
 </script>
 <style>
 /* Layout: nur die Kopfleiste schwarz (Logo + WhatsApp), alles darunter auf Weiß mit feinen Linien; Formular als Herzstück; mobil feste Aktionsleiste unten. Festes Markenbild, daher kein Dark-Mode-Wechsel. */
@@ -157,6 +157,7 @@ section{padding-block:72px;border-top:1px solid var(--line)}
 .state h3::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--red);flex:none}
 .cities{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
 .cities li{padding:7px 13px;border:1px solid var(--line);border-radius:999px;font-size:14px;font-weight:600;background:var(--tint)}
+.local-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;max-width:900px}.local-grid h3{font:600 18px/1.3 var(--display);margin:0 0 8px}.local-grid p{color:var(--muted);margin:0}
 .area-note{margin:18px 0 0;color:var(--muted)}
 
 /* Formular */
@@ -313,8 +314,29 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
       <div class="sec-head">
         <p class="eyebrow">Autoankauf München</p>
         <h2>Dein Auto in München verkaufen, ohne Aufwand.</h2>
-        <p>Auch in München und im Umland holen wir regelmäßig Autos ab: Ob Tiefgarage in Schwabing, Straßenrand in Pasing oder Hof in Trudering, wir kommen mit Anhänger und Seilwinde und laden dein Auto direkt vor Ort auf.</p>
-        <p>Unser Standort in Thierhaupten liegt ca. 90 km von München entfernt. Wir holen auch in Dachau, Fürstenfeldbruck, Germering, Freising, Erding und Starnberg kostenlos ab. Du musst dein Auto nicht anmelden, reparieren oder irgendwo hinbringen: Wir kommen zu dir.</p>
+        <p>Auch in München und im Münchner Umland holen wir regelmäßig Autos ab. Ob Tiefgarage, Straßenrand oder Hinterhof: Wir kommen mit Anhänger und Seilwinde und laden dein Auto direkt vor Ort auf. Steht es in einer Tiefgarage, klären wir vorher kurz mit dir, wie wir am besten rankommen.</p>
+        <p>Unser Standort in Thierhaupten liegt ca. 90 km von München entfernt. Du musst dein Auto nicht anmelden, reparieren oder irgendwo hinbringen: Wir kommen zu dir.</p>
+      </div>
+      <div class="local-grid">
+        <div>
+          <h3>Abholung in München</h3>
+          <p>Wir holen kostenlos ab, zum Beispiel in Schwabing, Maxvorstadt, Pasing, Laim, Sendling, Giesing, Trudering, Neuperlach, Bogenhausen, Moosach und Milbertshofen.</p>
+        </div>
+        <div>
+          <h3>Abholung im Umland</h3>
+          <p>Auch rund um München sind wir unterwegs, etwa in Dachau, Fürstenfeldbruck, Germering, Freising, Erding, Starnberg, Unterschleißheim, Garching, Ottobrunn und Unterhaching.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Unfallwagen &amp; Motorschaden in Oberbayern</p>
+        <h2>Unfallwagen oder Motorschaden in München verkaufen</h2>
+        <p>Unfallwagen Ankauf in München und ganz Oberbayern: Hast du ein Gutachten mit Restwertangebot, zahlen wir dir 100 € mehr als das höchste Angebot, solange es noch gültig ist und das Auto dem Gutachten entspricht. Gerade in München ist ein beschädigtes Auto schnell ein Problem, weil Stellplätze knapp und teuer sind. Wir holen es ab, bevor weitere Standgebühren beim Abschleppdienst oder in der Werkstatt anfallen.</p>
+        <p>Motorschaden auf der A9, Getriebeschaden im Stadtverkehr oder ein Auto, das einfach nicht mehr anspringt: Wir kaufen dein Auto in München in jedem dieser Fälle. Du sparst dir das Inserat und die Besichtigungstermine mit fremden Leuten.</p>
       </div>
     </div>
   </section>
@@ -580,6 +602,9 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
         <h2>Gut zu wissen</h2>
       </div>
       <div class="faq">
+        <details><summary>Holt ihr in ganz München ab, auch im Umland?</summary><p>Ja. Wir holen im ganzen Stadtgebiet und im Umland kostenlos ab, zum Beispiel in Dachau, Freising, Erding, Fürstenfeldbruck oder Starnberg.</p></details>
+        <details><summary>Kauft ihr Unfallwagen in ganz Oberbayern?</summary><p>Ja. Neben München holen wir Unfallwagen auch in Ingolstadt, Neuburg an der Donau, Pfaffenhofen, Schrobenhausen und im übrigen Oberbayern ab.</p></details>
+        <details><summary>Mein Auto steht in einer Tiefgarage und fährt nicht mehr. Geht das trotzdem?</summary><p>Meistens ja. Schick uns vorher ein paar Fotos und sag uns, wie die Einfahrt aussieht. Dann planen wir die Abholung so, dass wir das Auto sicher herausbekommen.</p></details>
         <details><summary>Was kostet die Abholung?</summary><p>Nichts. Die Abholung mit unserem Anhänger ist in ganz Bayern und Baden-Württemberg kostenlos.</p></details>
         <details><summary>Wie bekomme ich mein Geld?</summary><p>Sofort bei der Abholung, wahlweise bar oder per Überweisung.</p></details>
         <details><summary>Kauft ihr auch Unfallwagen?</summary><p>Ja. Wir kaufen Autos mit Unfallschaden genauso wie Autos mit Motorschaden oder Getriebeschaden.</p></details>

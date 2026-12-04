@@ -14,7 +14,7 @@
 <link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96.png"><link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png">
 <link rel="preload" href="/assets/fonts/archivo-se-Medium.woff" as="font" type="font/woff" crossorigin>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"AutomotiveBusiness","name":"ST Automobile","legalName":"Stöckl und Straßer Räumungsservice GbR","url":"https://stautoankauf.de","description":"Ankauf von Autos mit Motorschaden, Unfallschaden, Getriebeschaden oder nicht fahrbereit. Kostenlose Abholung in ganz Bayern und Baden-Württemberg.","telephone":"+49 151 29629104","email":"stauto.ankauf@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Angerweg 1","postalCode":"86672","addressLocality":"Thierhaupten","addressCountry":"DE"},"areaServed":[{"@type":"State","name":"Bayern"},{"@type":"State","name":"Baden-Württemberg"}]}
+{"@context":"https://schema.org","@type":"AutomotiveBusiness","name":"ST Automobile","legalName":"Stöckl und Straßer Räumungsservice GbR","url":"https://stautoankauf.de","description":"Ankauf von Autos mit Motorschaden, Unfallschaden, Getriebeschaden oder nicht fahrbereit. Kostenlose Abholung in ganz Bayern und Baden-Württemberg.","telephone":"+49 151 29629104","email":"stauto.ankauf@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Angerweg 1","postalCode":"86672","addressLocality":"Thierhaupten","addressCountry":"DE"},"areaServed":[{"@type":"City","name":"Augsburg"},{"@type":"State","name":"Bayern"},{"@type":"State","name":"Baden-Württemberg"}]}
 </script>
 <style>
 /* Layout: nur die Kopfleiste schwarz (Logo + WhatsApp), alles darunter auf Weiß mit feinen Linien; Formular als Herzstück; mobil feste Aktionsleiste unten. Festes Markenbild, daher kein Dark-Mode-Wechsel. */
@@ -157,6 +157,7 @@ section{padding-block:72px;border-top:1px solid var(--line)}
 .state h3::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--red);flex:none}
 .cities{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
 .cities li{padding:7px 13px;border:1px solid var(--line);border-radius:999px;font-size:14px;font-weight:600;background:var(--tint)}
+.local-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;max-width:900px}.local-grid h3{font:600 18px/1.3 var(--display);margin:0 0 8px}.local-grid p{color:var(--muted);margin:0}
 .area-note{margin:18px 0 0;color:var(--muted)}
 
 /* Formular */
@@ -313,8 +314,29 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
       <div class="sec-head">
         <p class="eyebrow">Autoankauf Augsburg</p>
         <h2>Dein Auto in Augsburg verkaufen, ohne Aufwand.</h2>
-        <p>Augsburg liegt direkt vor unserer Haustür: Von Thierhaupten aus sind wir in rund einer halben Stunde bei dir, egal ob in Göggingen, Haunstetten, Lechhausen, Oberhausen oder in der Innenstadt.</p>
-        <p>Unser Standort in Thierhaupten liegt ca. 30 km von Augsburg entfernt. Wir holen auch in Gersthofen, Neusäß, Stadtbergen, Friedberg, Königsbrunn und Bobingen kostenlos ab. Du musst dein Auto nicht anmelden, reparieren oder irgendwo hinbringen: Wir kommen zu dir.</p>
+        <p>Augsburg liegt direkt vor unserer Haustür: Von Thierhaupten aus sind wir in rund einer halben Stunde bei dir. Für Augsburg brauchen wir meistens keinen langen Vorlauf, oft passt die Abholung schon in den nächsten Tagen.</p>
+        <p>Unser Standort in Thierhaupten liegt ca. 30 km von Augsburg entfernt. Du musst dein Auto nicht anmelden, reparieren oder irgendwo hinbringen: Wir kommen zu dir.</p>
+      </div>
+      <div class="local-grid">
+        <div>
+          <h3>Abholung in Augsburg</h3>
+          <p>Wir holen kostenlos ab, zum Beispiel in Göggingen, Haunstetten, Lechhausen, Oberhausen, Pfersee, Kriegshaber, Hochzoll, Bärenkeller, Universitätsviertel und die Innenstadt.</p>
+        </div>
+        <div>
+          <h3>Abholung im Umland</h3>
+          <p>Auch rund um Augsburg sind wir unterwegs, etwa in Gersthofen, Neusäß, Stadtbergen, Diedorf, Friedberg, Mering, Aichach, Königsbrunn, Bobingen und Meitingen.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Unfallwagen &amp; Motorschaden im Regierungsbezirk Schwaben</p>
+        <h2>Unfallwagen oder Motorschaden in Augsburg verkaufen</h2>
+        <p>Nach einem Unfall in Augsburg oder auf der B17 bekommst du von der Versicherung meist ein Gutachten mit Restwertangebot. Schick uns ein Foto der Restwert-Seite per WhatsApp: Wir zahlen dir 100 € mehr als das höchste Angebot, solange es noch gültig ist und das Auto dem Gutachten entspricht. Wir holen den Wagen ab, egal ob er bei dir vor der Tür, in einer Werkstatt oder auf dem Hof eines Abschleppdienstes steht.</p>
+        <p>Auch Autos mit Motorschaden, Getriebeschaden oder defekter Kupplung kaufen wir in Augsburg an. Viele Werkstätten raten bei älteren Autos von einer teuren Reparatur ab. Dann ist ein Verkauf an uns oft die einfachste Lösung: kein Inserat, keine Besichtigungen, keine Probefahrten.</p>
       </div>
     </div>
   </section>
@@ -580,6 +602,9 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
         <h2>Gut zu wissen</h2>
       </div>
       <div class="faq">
+        <details><summary>Holt ihr auch im Landkreis Augsburg und in Aichach-Friedberg ab?</summary><p>Ja. Wir holen in der ganzen Stadt Augsburg und in beiden Landkreisen kostenlos ab, zum Beispiel in Gersthofen, Neusäß, Königsbrunn, Friedberg oder Aichach.</p></details>
+        <details><summary>Mein Auto steht in einer Augsburger Werkstatt. Geht das?</summary><p>Ja. Sag uns einfach, wo das Auto steht. Wir sprechen den Abholtermin mit dir ab und laden es direkt dort auf.</p></details>
+        <details><summary>Wie schnell könnt ihr in Augsburg sein?</summary><p>Augsburg ist nur rund 30 km von unserem Standort entfernt. Oft klappt die Abholung schon in den nächsten Tagen, den genauen Termin machen wir mit dir aus.</p></details>
         <details><summary>Was kostet die Abholung?</summary><p>Nichts. Die Abholung mit unserem Anhänger ist in ganz Bayern und Baden-Württemberg kostenlos.</p></details>
         <details><summary>Wie bekomme ich mein Geld?</summary><p>Sofort bei der Abholung, wahlweise bar oder per Überweisung.</p></details>
         <details><summary>Kauft ihr auch Unfallwagen?</summary><p>Ja. Wir kaufen Autos mit Unfallschaden genauso wie Autos mit Motorschaden oder Getriebeschaden.</p></details>

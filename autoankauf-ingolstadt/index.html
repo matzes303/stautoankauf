@@ -14,7 +14,7 @@
 <link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96.png"><link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png">
 <link rel="preload" href="/assets/fonts/archivo-se-Medium.woff" as="font" type="font/woff" crossorigin>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"AutomotiveBusiness","name":"ST Automobile","legalName":"Stöckl und Straßer Räumungsservice GbR","url":"https://stautoankauf.de","description":"Ankauf von Autos mit Motorschaden, Unfallschaden, Getriebeschaden oder nicht fahrbereit. Kostenlose Abholung in ganz Bayern und Baden-Württemberg.","telephone":"+49 151 29629104","email":"stauto.ankauf@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Angerweg 1","postalCode":"86672","addressLocality":"Thierhaupten","addressCountry":"DE"},"areaServed":[{"@type":"State","name":"Bayern"},{"@type":"State","name":"Baden-Württemberg"}]}
+{"@context":"https://schema.org","@type":"AutomotiveBusiness","name":"ST Automobile","legalName":"Stöckl und Straßer Räumungsservice GbR","url":"https://stautoankauf.de","description":"Ankauf von Autos mit Motorschaden, Unfallschaden, Getriebeschaden oder nicht fahrbereit. Kostenlose Abholung in ganz Bayern und Baden-Württemberg.","telephone":"+49 151 29629104","email":"stauto.ankauf@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Angerweg 1","postalCode":"86672","addressLocality":"Thierhaupten","addressCountry":"DE"},"areaServed":[{"@type":"City","name":"Ingolstadt"},{"@type":"State","name":"Bayern"},{"@type":"State","name":"Baden-Württemberg"}]}
 </script>
 <style>
 /* Layout: nur die Kopfleiste schwarz (Logo + WhatsApp), alles darunter auf Weiß mit feinen Linien; Formular als Herzstück; mobil feste Aktionsleiste unten. Festes Markenbild, daher kein Dark-Mode-Wechsel. */
@@ -157,6 +157,7 @@ section{padding-block:72px;border-top:1px solid var(--line)}
 .state h3::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--red);flex:none}
 .cities{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
 .cities li{padding:7px 13px;border:1px solid var(--line);border-radius:999px;font-size:14px;font-weight:600;background:var(--tint)}
+.local-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;max-width:900px}.local-grid h3{font:600 18px/1.3 var(--display);margin:0 0 8px}.local-grid p{color:var(--muted);margin:0}
 .area-note{margin:18px 0 0;color:var(--muted)}
 
 /* Formular */
@@ -313,8 +314,29 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
       <div class="sec-head">
         <p class="eyebrow">Autoankauf Ingolstadt</p>
         <h2>Dein Auto in Ingolstadt verkaufen, ohne Aufwand.</h2>
-        <p>Ingolstadt und die Region 10 gehören zu unserem festen Abholgebiet. Gerade bei Audi-, VW- und Skoda-Modellen mit Motor- oder Getriebeschaden machen wir dir schnell ein faires Angebot.</p>
-        <p>Unser Standort in Thierhaupten liegt ca. 75 km von Ingolstadt entfernt. Wir holen auch in Gaimersheim, Manching, Kösching, Pfaffenhofen an der Ilm, Eichstätt und Schrobenhausen kostenlos ab. Du musst dein Auto nicht anmelden, reparieren oder irgendwo hinbringen: Wir kommen zu dir.</p>
+        <p>Ingolstadt und die ganze Region 10 gehören zu unserem festen Abholgebiet. Hier fahren besonders viele Audi, VW, Seat, Cupra und Skoda. Gerade bei diesen Modellen mit Motor- oder Getriebeschaden machen wir dir schnell ein faires Angebot.</p>
+        <p>Unser Standort in Thierhaupten liegt ca. 75 km von Ingolstadt entfernt. Du musst dein Auto nicht anmelden, reparieren oder irgendwo hinbringen: Wir kommen zu dir.</p>
+      </div>
+      <div class="local-grid">
+        <div>
+          <h3>Abholung in Ingolstadt</h3>
+          <p>Wir holen kostenlos ab, zum Beispiel in Mitte, Nordwest, Nordost, Friedrichshofen, Gerolfing, Etting, Oberhaunstadt, Mailing, Unsernherrn, Zuchering und Ringsee.</p>
+        </div>
+        <div>
+          <h3>Abholung im Umland</h3>
+          <p>Auch rund um Ingolstadt sind wir unterwegs, etwa in Gaimersheim, Manching, Kösching, Lenting, Großmehring, Wettstetten, Pfaffenhofen an der Ilm, Eichstätt, Schrobenhausen und Neuburg an der Donau.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Unfallwagen &amp; Motorschaden in Oberbayern</p>
+        <h2>Unfallwagen oder Motorschaden in Ingolstadt verkaufen</h2>
+        <p>Unfallwagen Ankauf in Ingolstadt und Oberbayern: Mit einem Gutachten samt Restwertangebot zahlen wir dir 100 € mehr als das höchste Angebot, solange es noch gültig ist und das Auto dem Gutachten entspricht.</p>
+        <p>Steuerkettenschaden, defekte DSG- oder S-tronic-Getriebe, Turbolader oder kapitaler Motorschaden: Solche Schäden sind teuer, und viele lassen sich nicht mehr wirtschaftlich reparieren. Wir kaufen das Auto trotzdem und holen es in Ingolstadt kostenlos ab.</p>
       </div>
     </div>
   </section>
@@ -580,6 +602,9 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px
         <h2>Gut zu wissen</h2>
       </div>
       <div class="faq">
+        <details><summary>Kauft ihr auch Audi mit Motorschaden oder Getriebeschaden?</summary><p>Ja. Audi, VW, Skoda, Seat und Cupra mit Motor- oder Getriebeschaden kaufen wir gerne an, auch wenn das Auto nicht mehr fährt.</p></details>
+        <details><summary>Holt ihr auch in Eichstätt und Pfaffenhofen ab?</summary><p>Ja. Die ganze Region 10 gehört zu unserem Abholgebiet, also auch die Landkreise Eichstätt, Pfaffenhofen an der Ilm und Neuburg-Schrobenhausen.</p></details>
+        <details><summary>Was brauche ich für ein Angebot?</summary><p>Ein paar Fotos, Marke, Modell, Baujahr, Kilometerstand und eine kurze Beschreibung des Schadens. Am schnellsten geht das per WhatsApp an 0151 29629104.</p></details>
         <details><summary>Was kostet die Abholung?</summary><p>Nichts. Die Abholung mit unserem Anhänger ist in ganz Bayern und Baden-Württemberg kostenlos.</p></details>
         <details><summary>Wie bekomme ich mein Geld?</summary><p>Sofort bei der Abholung, wahlweise bar oder per Überweisung.</p></details>
         <details><summary>Kauft ihr auch Unfallwagen?</summary><p>Ja. Wir kaufen Autos mit Unfallschaden genauso wie Autos mit Motorschaden oder Getriebeschaden.</p></details>
